@@ -16,9 +16,6 @@ Score Tracking: Keep track of your strokes and improve your game
 * Click and drag outside ball circle to rotate camera
 * Click and drag inside ball circle to give direction and force to ball, release to shoot.
 
-## Gameplay
-![Quiz Gif](http://i.giphy.com/dZjcXgYpWNnnjdEtiy.gif)
-
 ## Credit
 Art Asset:- https://www.kenney.nl/assets/minigolf-kit
 
