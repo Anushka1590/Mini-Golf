@@ -1,5 +1,15 @@
 # Mini-Golf
- Simple Mini-Golf game in Unity
+ A simple and fun mini golf game built with Unity. Navigate through challenging courses and try to get the ball in the hole with the fewest strokes possible!
+
+# About the project
+This is a 3D mini golf game featuring intuitive controls, physics-based gameplay, and engaging level design. Players can aim, adjust power, and putt their way through various obstacles to reach the goal.
+
+# Features
+Realistic Physics: Ball movement based on Unity's physics engine
+Intuitive Controls: Easy-to-learn aiming and power adjustment mechanics
+Multiple Levels: Various challenging courses to test your skills
+Score Tracking: Keep track of your strokes and improve your game
+3D Graphics: Immersive visual experience with smooth gameplay
 
 # Controls
 * Use mouse to navigate
@@ -12,13 +22,11 @@
 ## Credit
 Art Asset:- https://www.kenney.nl/assets/minigolf-kit
 
+# Learning Outcomes
+This project demonstrates:
 
-<a href="https://www.patreon.com/bePatron?u=2787703">
-  <img src="https://user-images.githubusercontent.com/39331790/55590317-6c603c80-572a-11e9-8f26-c5976ecf685b.png" width="200" height="47"/>
-</a>
-
-<a href="https://www.buymeacoffee.com/Madfireon">
-  <img src="https://www.the3rdsequence.com/texturedb/images/donate/buymeacoffee.svg" width="200" height="47"/>
-</a>
-
-</div>
+Unity game development basics
+Physics-based gameplay mechanics
+3D game design principles
+C# programming in Unity
+User interface implementation
